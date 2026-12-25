@@ -193,7 +193,7 @@ textarea{min-height:120px;resize:vertical}
     <div class="side">
       <h2>Get in touch</h2>
       <p>Tell us when you arrive (or arrived), what you've already done and which package interests you. We'll reply with a plan and next steps.</p>
-      <a class="mail" id="mailLink" href="mailto:BerlinStarter@gmail.com">BerlinStarter@gmail.com</a>
+      <a class="mail" id="mailLink" href="mailto:Starterberlin@gmail.com">Starterberlin@gmail.com</a>
           </div>
     <form id="form" novalidate>
       <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
@@ -201,9 +201,9 @@ textarea{min-height:120px;resize:vertical}
       <label>Package
         <select id="f-pkg" name="package">
           <option>Not sure yet</option>
-          <option>Basic (€49.99)</option>
-          <option>Relocation (€149.99)</option>
-          <option>Full relocation support (€299.99)</option>
+          <option>Basic (€99.99)</option>
+          <option>Relocation (€299.99)</option>
+          <option>Full relocation support (€399.99)</option>
         </select>
       </label>
       <label>Arrival date<input id="f-date" name="arrival" type="date"></label>
@@ -230,11 +230,11 @@ footer p{font-size:14px;color:#a3a5ab}
 
 <script>
 {
-  const EMAIL = 'BerlinStarter@gmail.com';
+  const EMAIL = 'Starterberlin@gmail.com';
   const pkgs = [
-    {name:'Basic', price:'49.99', for:'Guidance to do the essentials yourself.', items:['Anmeldung guidance','Bank account guidance','Insurance information','SIM and internet setup']},
-    {name:'Relocation', price:'149.99', top:true, for:'Hands-on help with your first big steps.', items:['Anmeldung support','Apartment or WG search assistance','Health insurance support','Bank account support','Tax ID guidance','Translations or help understanding letters']},
-    {name:'Full relocation support', price:'299.99', for:'We handle the paperwork with you, start to finish.', items:['Anmeldung support','Help with several appointments','Apartment search assistance','Document organisation','Translations or help understanding letters','Bank account support','Health insurance support','SIM and internet setup']}
+    {name:'Basic', price:'99.99', for:'Guidance to do the essentials yourself.', items:['Anmeldung guidance','Bank account guidance','Insurance information','SIM and internet setup']},
+    {name:'Relocation', price:'299.99', top:true, for:'Hands-on help with your first big steps.', items:['Anmeldung support','Apartment or WG search assistance','Health insurance support','Bank account support','Tax ID guidance','Translations or help understanding letters']},
+    {name:'Full relocation support', price:'399.99', for:'We handle the paperwork with you, start to finish.', items:['Anmeldung support','Help with several appointments','Apartment search assistance','Document organisation','Translations or help understanding letters','Bank account support','Health insurance support','SIM and internet setup']}
   ];
   document.getElementById('pkgs').innerHTML = pkgs.map(p => `
     <article class="pkg${p.top ? ' top' : ''}">
