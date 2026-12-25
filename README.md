@@ -14,7 +14,8 @@ The site is plain HTML (`index.html`, `impressum.html`, `datenschutz.html`) with
 
 ## Before going live
 
-- Fill in the yellow-marked fields (name, address, phone, VAT status) in `impressum.html` and `datenschutz.html`, then remove the marking.
+- Add the owner's full name and full street address to `impressum.html` and `datenschutz.html`; German law (§ 5 DDG) requires them.
+- If you get a VAT ID, add it to the Impressum.
 - The legal pages are templates, not legal advice; have them checked if unsure.
 
 ## Publish with GitHub Pages
