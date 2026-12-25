@@ -232,9 +232,9 @@ footer p{font-size:14px;color:#a3a5ab}
 {
   const EMAIL = 'Starterberlin@gmail.com';
   const pkgs = [
-    {name:'Basic', price:'99.99', for:'Guidance to do the essentials yourself.', items:['Anmeldung guidance','Bank account guidance','Insurance information','SIM and internet setup']},
-    {name:'Relocation', price:'299.99', top:true, for:'Hands-on help with your first big steps.', items:['Anmeldung support','Apartment or WG search assistance','Health insurance support','Bank account support','Tax ID guidance','Translations or help understanding letters']},
-    {name:'Full relocation support', price:'399.99', for:'We handle the paperwork with you, start to finish.', items:['Anmeldung support','Help with several appointments','Apartment search assistance','Document organisation','Translations or help understanding letters','Bank account support','Health insurance support','SIM and internet setup']}
+    {name:'Basic', price:'99', for:'Guidance to do the essentials yourself.', items:['Anmeldung guidance','Bank account guidance','Insurance information','SIM and internet setup']},
+    {name:'Relocation', price:'299', top:true, for:'Hands-on help with your first big steps.', items:['Anmeldung support','Apartment or WG search assistance','Health insurance support','Bank account support','Tax ID guidance','Translations or help understanding letters']},
+    {name:'Full relocation support', price:'399', for:'We handle the paperwork with you, start to finish.', items:['Anmeldung support','Help with several appointments','Apartment search assistance','Document organisation','Translations or help understanding letters','Bank account support','Health insurance support','SIM and internet setup']}
   ];
   document.getElementById('pkgs').innerHTML = pkgs.map(p => `
     <article class="pkg${p.top ? ' top' : ''}">
