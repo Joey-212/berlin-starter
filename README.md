@@ -8,7 +8,7 @@ The site is plain HTML (`index.html`, `impressum.html`, `datenschutz.html`) with
 
 | Package | Price |
 | --- | --- |
-| Basic | €49.99 |
+| Basic | €99.99 |
 | Relocation | €149.99 |
 | Full relocation support | €299.99 |
 
