@@ -6,15 +6,12 @@
 <title>Berlin Starter</title>
 <meta name="claude:search" content="A one-page website for Berlin Starter, a newcomer concierge service that helps people who have just arrived in Berlin get established. It shows an illustrated Berlin skyline, how the service works, three priced packages (Basic, Relocation, Full relocation support), short explanations of Anmeldung, tax ID and insurance, and a contact form.">
 <meta name="description" content="Berlin Starter helps newcomers get established in Berlin: Anmeldung, bank account, health insurance, apartment search, tax ID and help with German letters.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#12141a);--ink:light-dark(#15171c,#f2f2ef);--soft:light-dark(#5b5f69,#b4b7bf);--red:#e1251b;--yellow:#f6d31c;--band:light-dark(#f6f5f1,#1b1e26);--line:light-dark(#e4e2dc,#2c303a);--card:light-dark(#ffffff,#181b22)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Arial Black','Helvetica Neue',Arial,system-ui,sans-serif;letter-spacing:-.01em;line-height:1.05;margin:0}
 h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}
 p{margin:0}a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
@@ -30,7 +27,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <style>
 header{position:sticky;top:0;z-index:10;background:var(--red);color:#fff}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;font:800 20px Archivo,sans-serif;text-decoration:none}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px 'Arial Black',Arial,sans-serif;text-decoration:none}
 .logo span{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--yellow);color:#15171c;font-size:18px}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{text-decoration:none;font-weight:500;padding:10px 12px;border-radius:8px}
@@ -106,7 +103,7 @@ nav a:hover{background:rgba(255,255,255,.15)}
         <g fill="#15171c"><rect x="345" y="364" width="34" height="16" rx="2"/><rect x="389" y="364" width="34" height="16" rx="2"/><rect x="433" y="364" width="34" height="16" rx="2"/><rect x="477" y="364" width="34" height="16" rx="2"/><rect x="521" y="364" width="34" height="16" rx="2"/></g>
         <rect x="338" y="384" width="230" height="4" fill="#e1251b"/>
         <rect x="30" y="300" width="40" height="40" rx="6" fill="#0a5ca8"/>
-        <text x="50" y="330" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="28" fill="#fff">U</text>
+        <text x="50" y="330" text-anchor="middle" font-family="'Arial Black',Arial,sans-serif" font-weight="800" font-size="28" fill="#fff">U</text>
       </g>
     </svg>
   </div>
@@ -117,7 +114,7 @@ nav a:hover{background:rgba(255,255,255,.15)}
 .how .intro{max-width:40em;margin:14px 0 36px;color:var(--soft)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;list-style:none;padding:0;margin:0;counter-reset:s}
 .steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;counter-increment:s}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font:800 18px Archivo,sans-serif;margin-bottom:14px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fff;font:800 18px 'Arial Black',Arial,sans-serif;margin-bottom:14px}
 .steps h3{font-size:20px;margin-bottom:6px}
 .steps p{color:var(--soft)}
 </style>
@@ -143,8 +140,8 @@ nav a:hover{background:rgba(255,255,255,.15)}
 .pkg .tag{align-self:flex-start;background:var(--yellow);color:#15171c;font-weight:600;font-size:13px;padding:4px 10px;border-radius:999px;margin-bottom:10px}
 .pkg h3{font-size:24px}
 .pkg .for{color:var(--soft);margin:6px 0 18px}
-.price{font:800 44px/1 Archivo,sans-serif}
-.price small{font:500 15px Inter,sans-serif;color:var(--soft)}
+.price{font:800 44px/1 'Arial Black',Arial,sans-serif}
+.price small{font:500 15px system-ui,sans-serif;color:var(--soft)}
 .pkg ul{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px;flex:1}
 .pkg li{display:flex;gap:10px;align-items:flex-start}
 .pkg li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
@@ -165,7 +162,7 @@ nav a:hover{background:rgba(255,255,255,.15)}
 .guide{background:var(--band)}
 .guide .intro{max-width:40em;margin:14px 0 30px;color:var(--soft)}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 20px;margin-bottom:12px}
-summary{cursor:pointer;font:700 18px Archivo,sans-serif;padding:18px 0;min-height:44px;list-style-position:outside}
+summary{cursor:pointer;font:700 18px 'Arial Black',Arial,sans-serif;padding:18px 0;min-height:44px;list-style-position:outside}
 details p{padding:0 0 18px;color:var(--soft);max-width:60em}
 </style>
 <section class="guide" id="guide">
@@ -187,7 +184,7 @@ details p{padding:0 0 18px;color:var(--soft);max-width:60em}
 .contact .mail{display:inline-block;margin-top:20px;font-weight:600;font-size:18px}
 form{display:grid;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
 label{display:grid;gap:6px;font-weight:600;font-size:15px}
-input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+input,select,textarea{font:16px system-ui,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
 textarea{min-height:120px;resize:vertical}
 .msg{font-size:15px;color:var(--soft);min-height:1.4em}
 </style>
@@ -196,9 +193,8 @@ textarea{min-height:120px;resize:vertical}
     <div class="side">
       <h2>Get in touch</h2>
       <p>Tell us when you arrive (or arrived), what you've already done and which package interests you. We'll reply with a plan and next steps.</p>
-      <a class="mail" id="mailLink" href="mailto:hello@example.com">hello@example.com</a>
-      <p style="font-size:13px">Sample address: replace it with your own email before going live.</p>
-    </div>
+      <a class="mail" id="mailLink" href="mailto:BerlinStarter@gmail.com">BerlinStarter@gmail.com</a>
+          </div>
     <form id="form" novalidate>
       <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
       <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
@@ -228,13 +224,13 @@ footer p{font-size:14px;color:#a3a5ab}
   <div class="wrap">
     <a class="logo" href="#top" style="color:#fff"><span>B</span>Berlin Starter</a>
     <p>Newcomer concierge for people arriving in Berlin.</p>
-    <p>© <span id="yr"></span> Berlin Starter</p>
+    <p>© <span id="yr"></span> Berlin Starter · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
   </div>
 </footer>
 
 <script>
 {
-  const EMAIL = 'Berlinstarter@gmail.com';
+  const EMAIL = 'BerlinStarter@gmail.com';
   const pkgs = [
     {name:'Basic', price:'49.99', for:'Guidance to do the essentials yourself.', items:['Anmeldung guidance','Bank account guidance','Insurance information','SIM and internet setup']},
     {name:'Relocation', price:'149.99', top:true, for:'Hands-on help with your first big steps.', items:['Anmeldung support','Apartment or WG search assistance','Health insurance support','Bank account support','Tax ID guidance','Translations or help understanding letters']},

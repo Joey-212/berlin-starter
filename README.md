@@ -2,7 +2,7 @@
 
 One-page website for **Berlin Starter**, a newcomer concierge service for people arriving in Berlin.
 
-The site is a single file, `index.html`, with no build step.
+The site is plain HTML (`index.html`, `impressum.html`, `datenschutz.html`) with no build step.
 
 ## Packages on the site
 
@@ -14,8 +14,8 @@ The site is a single file, `index.html`, with no build step.
 
 ## Before going live
 
-- Replace the sample email `hello@example.com` in `index.html` (it appears in the contact section and in the script).
-- Add an Impressum and a privacy policy (Datenschutzerklärung), which German business websites need.
+- Fill in the yellow-marked fields (name, address, phone, VAT status) in `impressum.html` and `datenschutz.html`, then remove the marking.
+- The legal pages are templates, not legal advice; have them checked if unsure.
 
 ## Publish with GitHub Pages
 
